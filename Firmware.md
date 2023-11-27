@@ -1,4 +1,4 @@
-## Overview
+# Overview
 This repository contains the source code for an ESP32-based Cubot with web control capabilities. 
 
 # Prerequisites
