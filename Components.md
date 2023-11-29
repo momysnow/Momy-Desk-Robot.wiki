@@ -2,7 +2,7 @@
 <table>
   <tr>
     <th>
-      <div style="text-align: left;">1 pieces</div>
+      <div style="text-align: left;">1 piece</div>
       <div style="text-align: center;">
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/Freenove_ESP32_S3_WROOM_Board.png"
@@ -28,7 +28,7 @@
       </div>
     </th>
     <th>
-      <div style="text-align: left;">1 pieces</div>
+      <div style="text-align: left;">1 piece</div>
       <div style="text-align: center;">
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/Round_LCD_Display.png"
@@ -43,7 +43,7 @@
   </tr>
   <tr>
     <th>
-      <div style="text-align: left;">1 pieces</div>
+      <div style="text-align: left;">1 piece</div>
       <div style="text-align: center;">
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/DHT11.png"
@@ -56,7 +56,7 @@
       </div>
     </th>
     <th>
-      <div style="text-align: left;">1 pieces</div>
+      <div style="text-align: left;">1 piece</div>
       <div style="text-align: center;">
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/MAX98357A.png"
@@ -69,7 +69,7 @@
       </div>
     </th>
     <th>
-      <div style="text-align: left;">1 pieces</div>
+      <div style="text-align: left;">1 piece</div>
       <div style="text-align: center;">
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/TP4056.png"
@@ -84,7 +84,7 @@
   </tr>
   <tr>
     <th>
-      <div style="text-align: left;">1 pieces</div>
+      <div style="text-align: left;">1 piece</div>
       <div style="text-align: center;">
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/inmp441.png"
@@ -97,7 +97,7 @@
       </div>
     </th>
     <th>
-      <div style="text-align: left;">1 pieces</div>
+      <div style="text-align: left;">1 piece</div>
       <div style="text-align: center;">
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/ov2640.png"
@@ -125,7 +125,7 @@
   </tr>
   <tr>
     <th>
-      <div style="text-align: left;">1 pieces</div>
+      <div style="text-align: left;">1 piece</div>
       <div style="text-align: center;">
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/speaker_2W.png"
