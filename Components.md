@@ -24,7 +24,7 @@
         />
       </div>
       <div style="text-align: left;">
-        sg90-analog-9g
+        <a href="https://www.waveshare.com/product/robotics/motors-servos/servos/sg90-servo.htm">sg90-analog-9g</a>
       </div>
     </th>
     <th>
@@ -37,7 +37,7 @@
         />
       </div>
       <div style="text-align: left;">
-        Round_LCD_Display
+        <a href="https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-3/1.28inch-lcd-module.htm">Round_LCD_Display</a>
       </div>
     </th>
   </tr>
