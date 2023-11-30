@@ -475,17 +475,17 @@ The **mechanical parts** you find in STL format **have the right clearance for t
 
 ## Setting Print
 
-#### Printer brand:
+#### Printer brand
 Creality
-#### Printer:
+#### Printer
 Ender 3
-#### Supports:
+#### Supports
 Yes
-#### Resolution:
+#### Resolution
 0.12
-#### Infill:
+#### Infill
 40
-#### Filament material:
+#### Filament material
 petg
 
 # Robot assembly
