@@ -471,7 +471,7 @@
 
 # Printing pieces
 
-The **mechanical parts** you find in STL format **have the right clearance for the precision of my printer**, considering the material and settings **I used**. **In your case**, you should understand, **based on your experience** and depending on what you have and sometimes use, which clearances you should employ. **The project** I've published allows you to **have the entire robot model as a parametric model without any clearance**, so you can **set the appropriate clearances** for your needs.
+The **mechanical parts** you find in STL format **have the right tolerances for the precision of my printer**, considering the material and settings **I used**. **In your case**, you should understand, **based on your experience** and depending on what you have and sometimes use, which tolerances you should employ. **The project** I've published allows you to **have the entire robot model as a parametric model without any tolerance**, so you can **set the appropriate tolerances** for your needs.
 
 ## Setting Print
 
