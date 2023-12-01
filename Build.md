@@ -469,6 +469,118 @@
   </tr>
 </table>
 
+### Screws
+
+<table>
+  <tr>
+    <th>
+      <div>3 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/screw_m2x4.png"
+          alt="screw_m2x4"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m2x4
+      </div>
+    </th>
+    <th>
+      <div>4 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/screw_m2x5.png"
+          alt="screw_m2x5"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m2x5
+      </div>
+    </th>
+    <th>
+      <div>2 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/screw_m2x6.png"
+          alt="screw_m2x6"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m2x6
+      </div>
+    </th>
+    <th>
+      <div>9 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/original_screw_m2x8.png"
+          alt="original_screw_m2x8"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m2x8 (included with the sg90)
+      </div>
+    </th>
+    <th>
+      <div>3 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/screw_m2x8.png"
+          alt="screw_m2x8"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m2x8
+      </div>
+    </th>
+</tr>
+    <th>
+      <div>2 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/screw_m2x10.png"
+          alt="screw_m2x10"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m2x10
+      </div>
+    </th>
+    <th>
+      <div>2 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/screw_m2x12.png"
+          alt="screw_m2x12"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m2x12
+      </div>
+    </th>
+<th>
+      <div>1 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/51f504babc6e9e5f3d41ceb0fd03c81243ed8a0d/image/components_img/Physical/screw_m2x20.png"
+          alt="screw_m2x20"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m2x20
+      </div>
+    </th>
+  </tr>
+</table>
+
 # Printing pieces
 
 The **mechanical parts** you find in STL format **have the right tolerances for the precision of my printer**, considering the material and settings **I used**. **In your case**, you should understand, **based on your experience** and depending on what you have and sometimes use, which tolerances you should employ. **The project** I've published allows you to **have the entire robot model as a parametric model without any tolerance**, so you can **set the appropriate tolerances** for your needs.
