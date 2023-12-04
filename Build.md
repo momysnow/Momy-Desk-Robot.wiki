@@ -426,7 +426,7 @@
         />
       </div>
       <div>
-        bearing (type 6700ZZ)
+        <a href="https://amzn.eu/d/4FSmGKP">bearing 6700ZZ</a>
       </div>
     </th>
   </tr>
