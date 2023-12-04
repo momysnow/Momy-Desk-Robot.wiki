@@ -269,8 +269,6 @@
         extender
       </div>
     </th>
-  </tr>
-  <tr>
     <th>
       <div>1 pieces</div>
       <div>
@@ -297,6 +295,8 @@
         closing_screw
       </div>
     </th>
+  </tr>
+  <tr>
     <th>
       <div>2 piece</div>
       <div>
@@ -310,8 +310,6 @@
         tube_arm
       </div>
     </th>
-  </tr>
-  <tr>
     <th>
       <div>1 piece</div>
       <div>
@@ -351,8 +349,6 @@
         arm_R
       </div>
     </th>
-  </tr>
-  <tr>
     <th>
       <div>1 piece</div>
       <div>
@@ -366,6 +362,8 @@
         arm_L
       </div>
     </th>
+  </tr>
+  <tr>
     <th>
       <div>2 piece</div>
       <div>
@@ -392,8 +390,6 @@
         rotate_gear
       </div>
     </th>
-  </tr>
-  <tr>
     <th>
       <div>2 piece</div>
       <div>
@@ -418,6 +414,19 @@
       </div>
       <div>
         sphere
+      </div>
+    </th>
+    <th>
+      <div>3 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/0d90346d0f6ce9445e7b3d78bab9a7c45c0d671d/image/components_img/Physical/bearing.png"
+          alt="bearing"
+          height="100px"
+        />
+      </div>
+      <div>
+        bearing (type 6700ZZ)
       </div>
     </th>
   </tr>
