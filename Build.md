@@ -188,8 +188,6 @@
         support_L
       </div>
     </th>
-  </tr>
-  <tr>
     <th>
       <div>1 piece</div>
       <div>
