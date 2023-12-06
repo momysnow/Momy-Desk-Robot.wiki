@@ -585,6 +585,19 @@
         screw_m2x20
       </div>
     </th>
+<th>
+      <div>2 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/2d6ab9ad0b336c2d291991241330d589b877c802/image/components_img/Physical/screw_m3x36.png"
+          alt="screw_m3x36"
+          height="50px"
+        />
+      </div>
+      <div>
+        screw_m3x35 (in the project it is m3x36.5, but it is the same)
+      </div>
+    </th>
   </tr>
 </table>
 
