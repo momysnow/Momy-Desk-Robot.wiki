@@ -481,7 +481,7 @@
 <table>
   <tr>
     <th>
-      <div>5 piece</div>
+      <div>7 piece</div>
       <div>
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/screw_m2x4.png"
