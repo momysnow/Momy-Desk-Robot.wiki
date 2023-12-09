@@ -520,7 +520,7 @@
       </div>
     </th>
     <th>
-      <div>9 piece</div>
+      <div>8 piece</div>
       <div>
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/7730cf4be101ab3fb1956037390606105e666fc7/image/components_img/Physical/original_screw_m2x8.png"
