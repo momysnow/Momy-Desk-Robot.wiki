@@ -38,9 +38,9 @@ Go into the TFT_eSPI folder and paste this [file](https://github.com/momysnow/Mo
 * Base Servo --> 14
 
 ### Microphone
-* I2S_WS --> 15
-* I2S_SD --> 16
-* I2S_SCK --> 2
+* I2S_WS --> 9
+* I2S_SD --> 47
+* I2S_SCK --> 10
 
 ### DHT11 --> 11
 
