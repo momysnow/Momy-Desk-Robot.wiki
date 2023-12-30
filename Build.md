@@ -140,6 +140,32 @@
         speaker_2W
       </div>
     </th>
+<th>
+      <div>1 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/76f67adc09315e7b41ae14c9e3a281b7328a2392/image/components_img/Electronic/24-pin_0.5mm_FFC_FPC_Extender.jpg"
+          alt="24-pin 0.5mm FFC / FPC Extender"
+          height="100px"
+        />
+      </div>
+      <div>
+<a href="https://www.adafruit.com/product/4524">24-pin 0.5mm FFC / FPC Extender</a>
+      </div>
+    </th>
+<th>
+      <div>1 piece</div>
+      <div>
+        <img
+          src="https://cdn-shop.adafruit.com/970x728/4230-02.jpg"
+          alt="24-pin Extension Cable 0.5mm Pitch - 25cm"
+          height="200px"
+        />
+      </div>
+      <div>
+<a href="https://www.adafruit.com/product/4230">24-pin Extension Cable 0.5mm Pitch - 25cm</a>
+      </div>
+    </th>
   </tr>
 </table>
 
@@ -153,7 +179,7 @@
       <div>1 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/head_L.png"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/head_L.jpg"
           alt="head_L"
           height="200px"
         />
@@ -166,7 +192,7 @@
       <div>1 pieces</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/head_R.png"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/head_R.jpg"
           alt="head_R"
           height="200px"
         />
@@ -179,26 +205,13 @@
       <div>1 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/support_L.png"
-          alt="support_L"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/support.jpg"
+          alt="support"
           height="150px"
         />
       </div>
       <div>
-        support_L
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/support_R.png"
-          alt="support_R"
-          height="150px"
-        />
-      </div>
-      <div>
-        support_R
+        support
       </div>
     </th>
   </tr>
@@ -232,7 +245,7 @@
       <div>1 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/front_body.png"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/front_body.jpg"
           alt="front_body"
           height="200px"
         />
@@ -245,26 +258,13 @@
       <div>1 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/back_body.png"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/back_body.jpg"
           alt="back_body"
           height="200px"
         />
       </div>
       <div>
         back_body
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/extender.png"
-          alt="extender"
-          height="100px"
-        />
-      </div>
-      <div>
-        extender
       </div>
     </th>
     <th>
@@ -291,6 +291,19 @@
       </div>
       <div>
         closing_screw
+      </div>
+    </th>
+<th>
+      <div>3 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/0d90346d0f6ce9445e7b3d78bab9a7c45c0d671d/image/components_img/Physical/bearing.png"
+          alt="bearing"
+          height="100px"
+        />
+      </div>
+      <div>
+        <a href="https://amzn.eu/d/4FSmGKP">bearing 6700ZZ</a>
       </div>
     </th>
   </tr>
@@ -338,7 +351,7 @@
       <div>1 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/f04cfaeaad4f3260fdee88de60cac91da553ceec/image/components_img/Physical/arm.png"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/arm_R.jpg"
           alt="arm_R"
           height="200px"
         />
@@ -351,7 +364,7 @@
       <div>1 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/f04cfaeaad4f3260fdee88de60cac91da553ceec/image/components_img/Physical/arm.png"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/arm_L.jpg"
           alt="arm_L"
           height="200px"
         />
@@ -414,19 +427,6 @@
         sphere
       </div>
     </th>
-    <th>
-      <div>3 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/0d90346d0f6ce9445e7b3d78bab9a7c45c0d671d/image/components_img/Physical/bearing.png"
-          alt="bearing"
-          height="100px"
-        />
-      </div>
-      <div>
-        <a href="https://amzn.eu/d/4FSmGKP">bearing 6700ZZ</a>
-      </div>
-    </th>
   </tr>
 </table>
 
@@ -451,7 +451,20 @@
       <div>1 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/cover_base.png"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/base_cap.jpg"
+          alt="cover_cap"
+          height="50px"
+        />
+      </div>
+      <div>
+        cover_cap
+      </div>
+    </th>
+    <th>
+      <div>1 piece</div>
+      <div>
+        <img
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/cover_base.jpg"
           alt="cover_base"
           height="200px"
         />
@@ -464,7 +477,7 @@
       <div>2 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/f04cfaeaad4f3260fdee88de60cac91da553ceec/image/components_img/Physical/base_Rubber.png"
+          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/base_Rubber.jpg"
           alt="base_Rubber"
           height="150px"
         />
