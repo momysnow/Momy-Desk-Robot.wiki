@@ -72,16 +72,16 @@
       </div>
     </th>
     <th>
-      <div>1 piece</div>
+      <div>0 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/TP4056.png"
-          alt="TP4056"
+          src=""
+          alt=""
           height="200px"
         />
       </div>
       <div>
-        TP4056
+        power
       </div>
     </th>
   </tr>
