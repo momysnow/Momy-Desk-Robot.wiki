@@ -627,11 +627,11 @@ Ender 3
 #### Supports
 Yes
 #### Resolution
-0.12
+0.2
 #### Infill
-40
+100
 #### Filament material
-petg
+Pla
 
 # Robot assembly
 
