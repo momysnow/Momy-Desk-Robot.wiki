@@ -18,9 +18,11 @@ Pay close attention to the **clearances you use in the printed parts**; these ar
 I solved this by removing the power supply to the components from the esp, then I detached all the cables from the 3.3V, 5V and GND pins
 
 # Panic Core
-Check that you have not allocated too much memory to the tasks
-detailed explanation comes soon.
+Check that you have not allocated too much memory to the tasks.
+
+Detailed explanation comes soon.
 
 # Name of variables
 Always check that all variable names do not repeat, not even the file name.
-detailed explanation comes soon.
+
+Detailed explanation comes soon.
