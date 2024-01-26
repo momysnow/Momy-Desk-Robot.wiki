@@ -12,11 +12,28 @@
 * Octal SPI PSRAM
 
 ## Libraries
-* [TFT_eSPI library](https://github.com/Bodmer/TFT_eSPI) installed
-* [DHT sensor library](https://github.com/adafruit/DHT-sensor-library) installed
-* [ESP32Servo library](https://github.com/RoboticsBrno/ESP32Servo) installed
-* [WebServer library](https://github.com/espressif/arduino-esp32/blob/master/libraries/WebServer/src/WebServer.h) (included with ESP32 board support)
-* [SD_MMC library](https://github.com/espressif/arduino-esp32/tree/master/libraries/SD_MMC) (included with ESP32 board support)
+### to install
+* [TFT_eSPI](https://www.arduino.cc/reference/en/libraries/tft_espi/)
+* [DHT sensor](https://www.arduino.cc/reference/en/libraries/dht-sensor-library/)
+* [ESP32Servo](https://www.arduino.cc/reference/en/libraries/esp32servo/)
+* [PubSubClient](https://www.arduino.cc/reference/en/libraries/pubsubclient/)
+* [SimpleTimer](https://www.arduino.cc/reference/en/libraries/simpletimer/)
+* [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
+* [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
+* [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
+
+### included with ESP32 board support
+* [SD_MMC](https://github.com/espressif/arduino-esp32/tree/master/libraries/SD_MMC)
+* [Preferences]()
+* [ArduinoOTA]()
+* [EEPROM]()
+* [WiFiClient]()
+* [WiFi]()
+* [HTTPClient]()
+* [SPIFFS]()
+* [driver/i2s]()
+* [FS]()
+
 ### Setup
 Go into the TFT_eSPI folder and paste this [file](https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/utilities_code/User_Setup.h), for replace with the new version preconfigured with the parameters and pin for the screen.
 
