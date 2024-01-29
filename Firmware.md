@@ -19,8 +19,7 @@
 * [PubSubClient](https://www.arduino.cc/reference/en/libraries/pubsubclient/)
 * [SimpleTimer](https://www.arduino.cc/reference/en/libraries/simpletimer/)
 * [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
-* [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
-* [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
+* [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor)
 
 ### included with ESP32 board support
 * [SD_MMC](https://github.com/espressif/arduino-esp32/tree/master/libraries/SD_MMC)
