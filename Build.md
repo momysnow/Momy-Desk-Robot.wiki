@@ -172,70 +172,16 @@
 ## Mechanical components
 
 ### Head
-
-<table>
-  <tr>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/head_L.jpg"
-          alt="head_L"
-          height="200px"
-        />
-      </div>
-      <div>
-        head_L
-      </div>
-    </th>
-    <th>
-      <div>1 pieces</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/head_R.jpg"
-          alt="head_R"
-          height="200px"
-        />
-      </div>
-      <div>
-        head_R
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/support.jpg"
-          alt="support"
-          height="150px"
-        />
-      </div>
-      <div>
-        support
-      </div>
-    </th>
-  </tr>
-</table>
+<img
+   src="https://github.com/momysnow/Momy-Desk-Robot/blob/8dd2988baeaa0b88e9fc40c12982d4f66fa12031/image/tutorial/head.jpg"
+   alt="head"
+/>
 
 ### Neck
-
-<table>
-  <tr>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/neck.png"
-          alt="neck"
-          height="200px"
-        />
-      </div>
-      <div>
-        neck
-      </div>
-    </th>
-  </tr>
-</table>
+<img
+   src="https://github.com/momysnow/Momy-Desk-Robot/blob/af17b4ce51130906312d74295fea2ef8816b15f5/image/tutorial/neck.jpg"
+   alt="head"
+/>
 
 ### Body
 
@@ -431,63 +377,10 @@
 </table>
 
 ### Base
-
-<table>
-  <tr>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Physical/base.png"
-          alt="base"
-          height="200px"
-        />
-      </div>
-      <div>
-        base
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/base_cap.jpg"
-          alt="cover_cap"
-          height="50px"
-        />
-      </div>
-      <div>
-        cover_cap
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/cover_base.jpg"
-          alt="cover_base"
-          height="200px"
-        />
-      </div>
-      <div>
-        cover_base
-      </div>
-    </th>
-    <th>
-      <div>2 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/c9ef9cb2c6586b5ba8eec3f89f77bcabd8014081/image/components_img/Physical/base_Rubber.jpg"
-          alt="base_Rubber"
-          height="150px"
-        />
-      </div>
-      <div>
-        base_Rubber
-      </div>
-    </th>
-  </tr>
-</table>
+<img
+   src="https://github.com/momysnow/Momy-Desk-Robot/blob/8dd2988baeaa0b88e9fc40c12982d4f66fa12031/image/tutorial/base.jpg"
+   alt="head"
+/>
 
 ### Screws
 
