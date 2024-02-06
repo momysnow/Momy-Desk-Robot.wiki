@@ -44,20 +44,6 @@
       </div>
     </th>
   </tr>
-  <tr>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/DHT11.png"
-          alt="DHT11"
-          height="200px"
-        />
-      </div>
-      <div>
-        DHT11
-      </div>
-    </th>
     <th>
       <div>1 piece</div>
       <div>
