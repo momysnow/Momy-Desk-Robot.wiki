@@ -329,6 +329,10 @@ Yes
 #### Filament material
 Pla
 
+# Electrical diagram
+
+Coming Soon.
+
 # Robot assembly
 
 Coming Soon.
