@@ -48,7 +48,7 @@
 ### to install
 * [TFT_eSPI](https://www.arduino.cc/reference/en/libraries/tft_espi/)
 * [DHT sensor](https://www.arduino.cc/reference/en/libraries/dht-sensor-library/)
-* [ESP32Servo](https://www.arduino.cc/reference/en/libraries/esp32servo/)
+* [Adafruit PWM Servo Driver Library](https://www.arduino.cc/reference/en/libraries/adafruit-pwm-servo-driver-library/)
 * [PubSubClient](https://www.arduino.cc/reference/en/libraries/pubsubclient/)
 * [SimpleTimer](https://www.arduino.cc/reference/en/libraries/simpletimer/)
 * [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
