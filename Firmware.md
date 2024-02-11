@@ -1,3 +1,4 @@
+
 # Installation Guide
 
 1. **Install Arduino IDE**: 
@@ -52,10 +53,11 @@
 * [PubSubClient](https://www.arduino.cc/reference/en/libraries/pubsubclient/)
 * [SimpleTimer](https://www.arduino.cc/reference/en/libraries/simpletimer/)
 * [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
-* [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor)
+* [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor/)
+* [ArduinoJson](https://www.arduino.cc/reference/en/libraries/arduinojson/)
 
 ### included with ESP32 board support
-* [SD_MMC](https://github.com/espressif/arduino-esp32/tree/master/libraries/SD_MMC)
+* [SD_MMC](https://github.com/espressif/arduino-esp32/tree/master/libraries/SD_MMC/)
 * [Preferences]()
 * [ArduinoOTA]()
 * [EEPROM]()
@@ -65,3 +67,37 @@
 * [SPIFFS]()
 * [driver/i2s]()
 * [FS]()
+
+## Code workflow
+
+## Introduction
+The code is divided into two fundamental parts: setup and tasks. The setup initializes all components, checks for possible errors, and allows setting up all parts correctly. The tasks, on the other hand, are the beating heart of the robot, enabling the management of all its activities.
+
+## Explanation of Tasks
+
+The code utilizes the FreeRTOS operating system to manage tasks concurrently. The main tasks are:
+
+<img
+	src="https://github.com/momysnow/Momy-Desk-Robot/blob/9cd676a19303dc9f7cd940ccb0e60dfe23d9fb6a/image/tutorial/firmware/task.jpg"
+	alt="firmware task"
+	width="1000px"
+/>
+
+1. **AnimationTask**: This task manages the animations of the device's eyes. It alternates between an appearance of open eyes and closed eyes.
+
+2. **temp_sensorTask**: This task constantly monitors the temperature and, if it detects a critical temperature, displays a warning image on the display and puts the device into sleep mode to conserve energy.
+
+3. **TouchTask**: This task manages interaction with the touchscreen. It monitors touch on the touchscreen and, if it detects a touch above a certain threshold, performs an animation and updates the emotional state of the device.
+
+4. **StreamVideoTask**: This task manages the continuous loading of images from the camera to a remote server.
+
+5. **EmotionTask**: This task handles the processing of the device's emotions. Currently, it appears to be empty and requires implementation.
+
+6. **AudioStreamTask**: Coming soon.
+
+## Explanation of Features
+<img
+	src="https://github.com/momysnow/Momy-Desk-Robot/blob/9cd676a19303dc9f7cd940ccb0e60dfe23d9fb6a/image/tutorial/firmware/features.jpg"
+	alt="firmware features"
+	width="800px"
+/>
