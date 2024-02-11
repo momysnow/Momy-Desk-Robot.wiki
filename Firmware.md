@@ -1,7 +1,3 @@
-Certainly! Here's a revised version of the installation guide with improved formatting and clarity:
-
----
-
 # Installation Guide
 
 1. **Install Arduino IDE**: 
