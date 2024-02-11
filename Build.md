@@ -112,16 +112,16 @@
       </div>
     </th>
     <th>
-      <div>2 pieces</div>
+      <div>1 piece</div>
       <div>
         <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/Li-ion_18650.png"
-          alt="Li-ion_18650"
+          src="https://m.media-amazon.com/images/I/610+FC9CNQL._AC_SL1000_.jpg"
+          alt="Tipo-C USB-C PD2.0 PD3.0"
           height="200px"
         />
       </div>
       <div>
-        Li-ion_18650
+       <a href="https://www.amazon.it/Detector-Alimentatore-Adattamento-Componenti-Dimensioni/dp/B08FD6381L/ref=sr_1_1_sspa?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1G65VZR2J1QIE&keywords=module+usb+pd&qid=1703338513&sprefix=module+usbc+pd%2Caps%2C102&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1">Tipo-C USB-C PD2.0 PD3.0</a>
       </div>
     </th>
   </tr>
@@ -163,21 +163,6 @@
       </div>
       <div>
 <a href="https://www.adafruit.com/product/4230">24-pin Extension Cable 0.5mm Pitch - 25cm</a>
-      </div>
-    </th>
-  </tr>
-  <tr>
-<th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://m.media-amazon.com/images/I/610+FC9CNQL._AC_SL1000_.jpg"
-          alt="Tipo-C USB-C PD2.0 PD3.0"
-          height="200px"
-        />
-      </div>
-      <div>
-       <a href="https://www.amazon.it/Detector-Alimentatore-Adattamento-Componenti-Dimensioni/dp/B08FD6381L/ref=sr_1_1_sspa?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1G65VZR2J1QIE&keywords=module+usb+pd&qid=1703338513&sprefix=module+usbc+pd%2Caps%2C102&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1">Tipo-C USB-C PD2.0 PD3.0</a>
       </div>
     </th>
   </tr>
