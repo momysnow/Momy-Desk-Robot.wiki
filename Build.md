@@ -1,4 +1,3 @@
-
 # Components
 
 ## Electrical components
