@@ -58,16 +58,29 @@
       </div>
     </th>
     <th>
-      <div>0 piece</div>
+      <div>1 piece</div>
       <div>
         <img
-          src=""
-          alt=""
+          src="https://cdn-shop.adafruit.com/970x728/815-10.jpg"
+          alt="Adafruit 16-Channel 12-bit PWM/Servo Driver - I2C interface - PCA9685"
           height="200px"
         />
       </div>
       <div>
-        power
+       <a href="https://www.adafruit.com/product/815">servo driver - PCA9685</a>
+      </div>
+    </th>
+<th>
+      <div>1 piece</div>
+      <div>
+        <img
+          src="https://m.media-amazon.com/images/I/61a95wb1MDL._AC_SL1100_.jpg"
+          alt="Step-Down"
+          height="200px"
+        />
+      </div>
+      <div>
+       <a href="https://www.amazon.it/dp/B07VQ89RZG?psc=1&ref=ppx_yo2ov_dt_b_product_details">Step-Down</a>
       </div>
     </th>
   </tr>
@@ -150,6 +163,21 @@
       </div>
       <div>
 <a href="https://www.adafruit.com/product/4230">24-pin Extension Cable 0.5mm Pitch - 25cm</a>
+      </div>
+    </th>
+  </tr>
+  <tr>
+<th>
+      <div>1 piece</div>
+      <div>
+        <img
+          src="https://m.media-amazon.com/images/I/610+FC9CNQL._AC_SL1000_.jpg"
+          alt="Tipo-C USB-C PD2.0 PD3.0"
+          height="200px"
+        />
+      </div>
+      <div>
+       <a href="https://www.amazon.it/Detector-Alimentatore-Adattamento-Componenti-Dimensioni/dp/B08FD6381L/ref=sr_1_1_sspa?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1G65VZR2J1QIE&keywords=module+usb+pd&qid=1703338513&sprefix=module+usbc+pd%2Caps%2C102&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1">Tipo-C USB-C PD2.0 PD3.0</a>
       </div>
     </th>
   </tr>
