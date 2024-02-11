@@ -1,3 +1,4 @@
+
 # Components
 
 ## Electrical components
@@ -108,7 +109,7 @@
         />
       </div>
       <div>
-        ov2640
+        ov2640 (included with  <a href="https://github.com/Freenove/Freenove_ESP32_S3_WROOM_Board">Freenove_ESP32_S3_WROOM_Board</a>)
       </div>
     </th>
     <th>
@@ -171,18 +172,21 @@
 ## Mechanical components
 
 ### Head
+
 <img
    src="https://github.com/momysnow/Momy-Desk-Robot/blob/8dd2988baeaa0b88e9fc40c12982d4f66fa12031/image/tutorial/head.jpg"
    alt="head"
 />
 
 ### Neck
+
 <img
    src="https://github.com/momysnow/Momy-Desk-Robot/blob/af17b4ce51130906312d74295fea2ef8816b15f5/image/tutorial/neck.jpg"
    alt="head"
 />
 
 ### Body
+
 <img
    src="https://github.com/momysnow/Momy-Desk-Robot/blob/601d5fd707a96cfaef42510ee2975ad9163af2bb/image/tutorial/body.jpg"
    alt="head"
@@ -193,6 +197,7 @@
 />
 
 ### Base
+
 <img
    src="https://github.com/momysnow/Momy-Desk-Robot/blob/8dd2988baeaa0b88e9fc40c12982d4f66fa12031/image/tutorial/base.jpg"
    alt="head"
@@ -330,16 +335,27 @@ The **mechanical parts** you find in STL format **have the right tolerances for 
 ## Setting Print
 
 #### Printer brand
+
 Creality
+
 #### Printer
+
 Ender 3
+
 #### Supports
+
 Yes
+
 #### Resolution
+
 0.2
+
 #### Infill
+
 100
+
 #### Filament material
+
 Pla
 
 # Electrical diagram
