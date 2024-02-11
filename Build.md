@@ -55,7 +55,7 @@
         />
       </div>
       <div>
-        MAX98357A
+        <a href="https://www.adafruit.com/product/3006">MAX98357A</a>
       </div>
     </th>
     <th>
@@ -96,7 +96,7 @@
         />
       </div>
       <div>
-        inmp441
+        <a href="https://www.amazon.it/TECNOIOT-Omnidirectional-Microphone-Interface-Precision/dp/B07YXFTMK1">inmp441</a>
       </div>
     </th>
     <th>
@@ -132,12 +132,12 @@
       <div>
         <img
           src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Electronic/speaker_2W.png"
-          alt="speaker_2W"
+          alt="speaker_1W"
           height="200px"
         />
       </div>
       <div>
-        speaker_2W
+        <a href="https://www.adafruit.com/product/4227">speaker_1W</a>
       </div>
     </th>
 <th>
