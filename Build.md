@@ -171,36 +171,9 @@
 
 ## Mechanical components
 
-### Head
-
 <img
-   src="https://github.com/momysnow/Momy-Desk-Robot/blob/8dd2988baeaa0b88e9fc40c12982d4f66fa12031/image/tutorial/head.jpg"
-   alt="head"
-/>
-
-### Neck
-
-<img
-   src="https://github.com/momysnow/Momy-Desk-Robot/blob/af17b4ce51130906312d74295fea2ef8816b15f5/image/tutorial/neck.jpg"
-   alt="head"
-/>
-
-### Body
-
-<img
-   src="https://github.com/momysnow/Momy-Desk-Robot/blob/601d5fd707a96cfaef42510ee2975ad9163af2bb/image/tutorial/body.jpg"
-   alt="head"
-/>
-<img
-   src="https://github.com/momysnow/Momy-Desk-Robot/blob/601d5fd707a96cfaef42510ee2975ad9163af2bb/image/tutorial/arm.jpg"
-   alt="head"
-/>
-
-### Base
-
-<img
-   src="https://github.com/momysnow/Momy-Desk-Robot/blob/8dd2988baeaa0b88e9fc40c12982d4f66fa12031/image/tutorial/base.jpg"
-   alt="head"
+   src="https://github.com/momysnow/Momy-Desk-Robot/blob/478cc1d710dd6b81c00dcc93339190390dc61ae7/image/tutorial/momyfull.jpg"
+   alt="momyfull"
 />
 
 ### Screws
