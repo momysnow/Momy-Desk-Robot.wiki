@@ -70,10 +70,10 @@
 
 ## Code workflow
 
-## Introduction
+### Introduction
 The code is divided into two fundamental parts: setup and tasks. The setup initializes all components, checks for possible errors, and allows setting up all parts correctly. The tasks, on the other hand, are the beating heart of the robot, enabling the management of all its activities.
 
-## Explanation of Tasks
+### Explanation of Tasks
 
 The code utilizes the FreeRTOS operating system to manage tasks concurrently. The main tasks are:
 
@@ -95,7 +95,7 @@ The code utilizes the FreeRTOS operating system to manage tasks concurrently. Th
 
 6. **AudioStreamTask**: Coming soon.
 
-## Explanation of Features
+### Explanation of Features
 <img
 	src="https://github.com/momysnow/Momy-Desk-Robot/blob/9cd676a19303dc9f7cd940ccb0e60dfe23d9fb6a/image/tutorial/firmware/features.jpg"
 	alt="firmware features"
