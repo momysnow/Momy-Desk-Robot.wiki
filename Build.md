@@ -2,171 +2,20 @@
 
 ## Electrical components
 
-<table>
-  <tr>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/Freenove_ESP32_S3_WROOM_Board.png"
-          alt="Freenove_ESP32_S3_WROOM_Board"
-          height="200px"
-        />
-      </div>
-      <div>
-        <a href="https://github.com/Freenove/Freenove_ESP32_S3_WROOM_Board">Freenove_ESP32_S3_WROOM_Board</a>
-      </div>
-    </th>
-    <th>
-      <div>6 pieces</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Electronic/sg90-analog-9g.png"
-          alt="sg90-analog-9g"
-          height="200px"
-        />
-      </div>
-      <div>
-        <a href="https://www.waveshare.com/product/robotics/motors-servos/servos/sg90-servo.htm">sg90-analog-9g</a>
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/Round_LCD_Display.png"
-          alt="Round_LCD_Display"
-          height="200px"
-        />
-      </div>
-      <div>
-        <a href="https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-3/1.28inch-lcd-module.htm">Round_LCD_Display</a>
-      </div>
-    </th>
-  </tr>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/MAX98357A.png"
-          alt="MAX98357A"
-          height="200px"
-        />
-      </div>
-      <div>
-        <a href="https://www.adafruit.com/product/3006">MAX98357A</a>
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://cdn-shop.adafruit.com/970x728/815-10.jpg"
-          alt="Adafruit 16-Channel 12-bit PWM/Servo Driver - I2C interface - PCA9685"
-          height="200px"
-        />
-      </div>
-      <div>
-       <a href="https://www.adafruit.com/product/815">servo driver - PCA9685</a>
-      </div>
-    </th>
-<th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://m.media-amazon.com/images/I/61a95wb1MDL._AC_SL1100_.jpg"
-          alt="Step-Down"
-          height="200px"
-        />
-      </div>
-      <div>
-       <a href="https://www.amazon.it/dp/B07VQ89RZG?psc=1&ref=ppx_yo2ov_dt_b_product_details">Step-Down</a>
-      </div>
-    </th>
-  </tr>
-  <tr>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/inmp441.png"
-          alt="inmp441"
-          height="200px"
-        />
-      </div>
-      <div>
-        <a href="https://www.amazon.it/TECNOIOT-Omnidirectional-Microphone-Interface-Precision/dp/B07YXFTMK1">inmp441</a>
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/image/components_img/ov2640.png"
-          alt="ov2640"
-          height="200px"
-        />
-      </div>
-      <div>
-        ov2640 (included with  <a href="https://github.com/Freenove/Freenove_ESP32_S3_WROOM_Board">Freenove_ESP32_S3_WROOM_Board</a>)
-      </div>
-    </th>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://m.media-amazon.com/images/I/610+FC9CNQL._AC_SL1000_.jpg"
-          alt="Tipo-C USB-C PD2.0 PD3.0"
-          height="200px"
-        />
-      </div>
-      <div>
-       <a href="https://www.amazon.it/Detector-Alimentatore-Adattamento-Componenti-Dimensioni/dp/B08FD6381L/ref=sr_1_1_sspa?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1G65VZR2J1QIE&keywords=module+usb+pd&qid=1703338513&sprefix=module+usbc+pd%2Caps%2C102&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1">Tipo-C USB-C PD2.0 PD3.0</a>
-      </div>
-    </th>
-  </tr>
-  <tr>
-    <th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/495aa87ca627be42abbcced810a013db2c22b908/image/components_img/Electronic/speaker_2W.png"
-          alt="speaker_1W"
-          height="200px"
-        />
-      </div>
-      <div>
-        <a href="https://www.adafruit.com/product/4227">speaker_1W</a>
-      </div>
-    </th>
-<th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://github.com/momysnow/Momy-Desk-Robot/blob/76f67adc09315e7b41ae14c9e3a281b7328a2392/image/components_img/Electronic/24-pin_0.5mm_FFC_FPC_Extender.jpg"
-          alt="24-pin 0.5mm FFC / FPC Extender"
-          height="100px"
-        />
-      </div>
-      <div>
-<a href="https://www.adafruit.com/product/4524">24-pin 0.5mm FFC / FPC Extender</a>
-      </div>
-    </th>
-<th>
-      <div>1 piece</div>
-      <div>
-        <img
-          src="https://cdn-shop.adafruit.com/970x728/4230-02.jpg"
-          alt="24-pin Extension Cable 0.5mm Pitch - 25cm"
-          height="200px"
-        />
-      </div>
-      <div>
-<a href="https://www.adafruit.com/product/4230">24-pin Extension Cable 0.5mm Pitch - 25cm</a>
-      </div>
-    </th>
-  </tr>
-</table>
+| Componente (Link al Wiki) | Link per l'Acquisto | Quantità | Costo (Euro circa) |
+|----------------------------|---------------------|----------|--------------|
+| [Freenove_ESP32_S3_WROOM_Board](https://github.com/Freenove/Freenove_ESP32_S3_WROOM_Board) | [Aliexpress](https://it.aliexpress.com/item/1005004960637276.html?pdp_npi=4%40dis%21EUR%21%E2%82%AC%2013%2C99%21%E2%82%AC%2010%2C19%21%21%21106.18%2177.35%21%402103868a17078749052551494efc6d%2112000031163496708%21sh%21IT%210%21&spm=a2g0o.store_pc_allItems_or_groupList.new_all_items_2007602805351.1005004960637276&gatewayAdapt=glo2ita), [Amazon](https://www.amazon.com/FREENOVE-ESP32-S3-WROOM-Compatible-Wireless-Detailed/dp/B0BMQ8F7FN?ref_=ast_sto_dp) | 1 pezzo | 14 |
+| [sg90-analog-9g](https://en.wikipedia.org/wiki/Servo_control#SG90_servos) | [Waveshare](https://www.waveshare.com/product/robotics/motors-servos/servos/sg90-servo.htm) | 6 pezzi | 10 |
+| [Round_LCD_Display](https://www.waveshare.com/wiki/1.28inch_LCD_Module) | [Waveshare](https://www.waveshare.com/product/displays/lcd-oled/lcd-oled-3/1.28inch-lcd-module.htm), [Amazon](https://www.amazon.it/Waveshare-LCD-Raspberry-Risoluzione-Interfaccia/dp/B08V5538C6/ref=sr_1_3?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2MTQJUCYKZ5WN&keywords=1.28inch+LCD+Module&qid=1707875117&sprefix=1.28inch+lcd+module%2Caps%2C209&sr=8-3) | 1 pezzo | 22 |
+| [MAX98357A](https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp) | [Adafruit](https://www.adafruit.com/product/3006) | 1 pezzo | 6 |
+| [servo driver - PCA9685](https://learn.adafruit.com/16-channel-pwm-servo-driver) | [Adafruit](https://www.adafruit.com/product/815), [Amazon](https://www.amazon.it/ARCELI-Interfaccia-IIC-PCA9685-arduino-Raspberry/dp/B07RG9ZTMD/ref=sr_1_5?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1A7UA6BT00MVV&keywords=PCA9685&qid=1707875322&sprefix=pca9685%2Caps%2C375&sr=8-5) | 1 pezzo | 9 |
+| Step-Down | [Amazon](https://www.amazon.it/dp/B07VQ89RZG?psc=1&ref=ppx_yo2ov_dt_b_product_details) | 1 pezzo | 9 |
+| [inmp441](https://invensense.tdk.com/wp-content/uploads/2015/02/INMP441.pdf) | [Amazon](https://www.amazon.it/TECNOIOT-Omnidirectional-Microphone-Interface-Precision/dp/B07YXFTMK1), [Aliexpress](https://it.aliexpress.com/item/1005006109471759.html?spm=a2g0o.productlist.main.1.6ccc63d8i6NWe5&algo_pvid=2d20a538-a1de-4b1c-ae7a-f45e8f257207&aem_p4p_detail=202402131749573616129003898880009431612&algo_exp_id=2d20a538-a1de-4b1c-ae7a-f45e8f257207-0&pdp_npi=4%40dis%21EUR%216.01%211.75%21%21%2145.57%2113.22%21%40211b801a17078753971205439ef42c%2112000035788707400%21sea%21IT%212764579671%21&curPageLogUid=zPlWabwLM6sD&utparam-url=scene%3Asearch%7Cquery_from%3A&search_p4p_id=202402131749573616129003898880009431612_1) | 1 pezzo | 2 |
+| [ov2640](https://github.com/Freenove/Freenove_ESP32_S3_WROOM_Board/tree/main/Datasheet/OV2640) (incluso con Freenove_ESP32_S3_WROOM_Board) | included with esp32s3 | 1 pezzo | - |
+| [Tipo-C USB-C PD2.0 PD3.0](https://github.com/manuelbl/zy12pdn-oss) | [Amazon](https://www.amazon.it/Detector-Alimentatore-Adattamento-Componenti-Dimensioni/dp/B08FD6381L/ref=sr_1_1_sspa?__mk_it_IT=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1G65VZR2J1QIE&keywords=module+usb+pd&qid=1703338513&sprefix=module+usbc+pd%2Caps%2C102&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1), [Aliexpress](https://it.aliexpress.com/item/1005006414764333.html?spm=a2g0o.productlist.main.19.412e6b42VQrOH5&algo_pvid=39673320-3140-45df-ab36-ba1140bcc19a&algo_exp_id=39673320-3140-45df-ab36-ba1140bcc19a-9&pdp_npi=4%40dis%21EUR%214.30%213.87%21%21%2132.63%2129.37%21%40211b801a17078755722006508ef42c%2112000037084238345%21sea%21IT%212764579671%21&curPageLogUid=ajDEMUIlKMkX&utparam-url=scene%3Asearch%7Cquery_from%3A) | 1 pezzo | 5 |
+| speaker_1W | [Adafruit](https://www.adafruit.com/product/4227), [Aliexpress(2030)](https://it.aliexpress.com/item/1005006116555207.html?spm=a2g0o.productlist.main.5.7e693f8bR0iKIm&algo_pvid=cbac25cc-9475-4386-a115-8f4d21562cc3&algo_exp_id=cbac25cc-9475-4386-a115-8f4d21562cc3-2&pdp_npi=4%40dis%21EUR%210.84%210.72%21%21%216.36%215.47%21%40211b801a17078756874017330ef42c%2112000035824265958%21sea%21IT%212764579671%21&curPageLogUid=ZsL5A9qRelk1&utparam-url=scene%3Asearch%7Cquery_from%3A) | 1 pezzo | 1 |
+| 24-pin 0.5mm FFC / FPC Extender | [Adafruit](https://www.adafruit.com/product/4524), [Aliexpress](https://it.aliexpress.com/item/1005006003132620.html?spm=a2g0o.productlist.main.17.6bf6648cn6rEHd&algo_pvid=f9f2bf9b-9939-40bb-949a-6efeb03c7cad&algo_exp_id=f9f2bf9b-9939-40bb-949a-6efeb03c7cad-8&pdp_npi=4%40dis%21EUR%214.71%212.83%21%21%2135.70%2121.42%21%40211b801a17078759256728616ef42c%2112000035267047240%21sea%21IT%212764579671%21&curPageLogUid=iXveTre4aMej&utparam-url=scene%3Asearch%7Cquery_from%3A) | 1 pezzo | 3 |
+| 24-pin Extension Cable 0.5mm Pitch - 20/25cm | [Adafruit](https://www.adafruit.com/product/4230), [Aliexpress](https://it.aliexpress.com/item/1005005978441534.html?spm=a2g0o.productlist.main.9.6bf6648cn6rEHd&algo_pvid=f9f2bf9b-9939-40bb-949a-6efeb03c7cad&algo_exp_id=f9f2bf9b-9939-40bb-949a-6efeb03c7cad-4&pdp_npi=4%40dis%21EUR%212.71%212.71%21%21%2120.58%2120.58%21%40211b801a17078759256728616ef42c%2112000035145301579%21sea%21IT%212764579671%21&curPageLogUid=kwBMxF55aIg8&utparam-url=scene%3Asearch%7Cquery_from%3A) | 1 pezzo | 4 |
 
 ## Mechanical components
 
