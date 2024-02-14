@@ -13,7 +13,7 @@ This is the order to follow to complete the project. In the Build section, every
 
 To simplify communication, I have set up a [Discord Server](https://discord.gg/V63W7n23pe) where you can receive real-time updates on the project and reach out to me for anything, ensuring more timely responses.
 
-# Utilizzo
+# Usage
 Coming Soon
 
 # Workflow
