@@ -18,55 +18,51 @@
 | 24-pin Extension Cable 0.5mm Pitch - 20/25cm | [Adafruit](https://www.adafruit.com/product/4230), [Aliexpress](https://it.aliexpress.com/item/1005005978441534.html?spm=a2g0o.productlist.main.9.6bf6648cn6rEHd&algo_pvid=f9f2bf9b-9939-40bb-949a-6efeb03c7cad&algo_exp_id=f9f2bf9b-9939-40bb-949a-6efeb03c7cad-4&pdp_npi=4%40dis%21EUR%212.71%212.71%21%21%2120.58%2120.58%21%40211b801a17078759256728616ef42c%2112000035145301579%21sea%21IT%212764579671%21&curPageLogUid=kwBMxF55aIg8&utparam-url=scene%3Asearch%7Cquery_from%3A) | 1 | 4 |
 
 ## Mechanical components
-
+### Print
 <img
    src="https://github.com/momysnow/Momy-Desk-Robot/blob/478cc1d710dd6b81c00dcc93339190390dc61ae7/image/tutorial/momyfull.jpg"
    alt="momyfull"
 />
 
-### Screws
-
-| Screw Type | Quantity |
-|------------|----------|
-| m2x4 | 7 |
-| m2x5 | 4 |
-| m2x6 | 2 |
-| m2x8 (included with the sg90) | 8 |
-| m2x8 | 3 |
-| m2x10 | 2 |
-| m2x12 | 2 |
-| m2x20 | 1 |
-| m3x35 (in the project it is m3x36.5, but it is the same) | 2 |
-
-# Printing pieces
+| Component                                                                                                                                                 | Quantity | Material                              | Cost (Approx. Euro) |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------|----------|---------------------------------------|---------------------|
+| [Base_Bottom](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/base/Base_Bottom)                      | 1        | pla                                   | Coming Soon         |
+| [Base_Cap](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/base/Base_Cap)                            | 1        | pla                                   | Coming Soon         |
+| [Base_Rubber_Pad](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/base/Base_Rubber_Pad_x2)           | 2        | tpu                                   | Coming Soon         |
+| [Base_Top](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/base/Base_Top.stl)                        | 1        | pla                                   | Coming Soon         |
+| [Body_Anterior](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Anterior.stl)              | 1        | pla                                   | Coming Soon         |
+| [Body_Arm_Left](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Arm_Left.stl)              | 1        | pla                                   | Coming Soon         |
+| [Body_Arm_Right](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Arm_Right.stl)            | 1        | pla                                   | Coming Soon         |
+| [Body_Arm_Tube](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Arm_Tube_x2.stl)           | 2        | preferably metallic otherwise in pla  | Coming Soon         |
+| [Body_Ball](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Ball_x2.stl)                   | 2        | pla                                   | Coming Soon         |
+| [Body_Closing_Screw](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Closing_Screw_x2.stl) | 2        | pla                                   | Coming Soon         |
+| [Body_Gear_Rotate](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Gear_Rotate_x2.stl)     | 2        | pla                                   | Coming Soon         |
+| [Body_Gear](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Gear_x2.stl)                   | 2        | pla                                   | Coming Soon         |
+| [Body_Push_Pin_Left](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Push_Pin_Left.stl)    | 1        | pla                                   | Coming Soon         |
+| [Body_Push_Pin_Right](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Push_Pin_Right.stl)  | 1        | pla                                   | Coming Soon         |
+| [Body_Rear](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Rear.stl)                      | 1        | pla                                   | Coming Soon         |
+| [Body_Rotate_Arm](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/body/Body_Rotate_Arm_x2.stl)       | 2        | pla                                   | Coming Soon         |
+| [Neck](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/Neck.stl)                                     | 1        | pla                                   | Coming Soon         |
+| [Head_Left](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/head/Head_Left.stl)                      | 1        | pla                                   | Coming Soon         |
+| [Head_Right](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/head/Head_Right.stl)                    | 1        | pla                                   | Coming Soon         |
+| [Head_Support](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/head/Head_Support.stl)                | 1        | pla                                   | Coming Soon         |
+| [Hat](https://github.com/momysnow/Momy-Desk-Robot/blob/bcfbc16d1fb13c549a1b7ee22c729391555339f9/components/Hat.stl)                                       | 1        | pla                                   | Coming Soon         |
 
 The **mechanical parts** you find in STL format **have the right tolerances for the precision of my printer**, considering the material and settings **I used**. **In your case**, you should understand, **based on your experience** and depending on what you have and sometimes use, which tolerances you should employ. **The project** I've published allows you to **have the entire robot model as a parametric model without any tolerance**, so you can **set the appropriate tolerances** for your needs.
 
-## Setting Print
-
-#### Printer brand
-
-Creality
-
-#### Printer
-
-Ender 3
-
-#### Supports
-
-Yes
-
-#### Resolution
-
-0.2
-
-#### Infill
-
-100
-
-#### Filament material
-
-Pla
+### Buy
+| Component | Quantity | Purchase Link | Cost (Approx. Euro) | 
+|------------|----------|---------------|---------------------|
+| Screw m2x4 | 7 | - | - |
+| Screw m2x5 | 4 | - | - |
+| Screw m2x6 | 2 | - | - |
+| Screw m2x8 (included with the sg90) | 8 | - | - |
+| Screw m2x8 | 3 | - | - |
+| Screw m2x10 | 2 | - | - |
+| Screw m2x12 | 2 | - | - |
+| Screw m2x20 | 1 | - | - |
+| Screw m3x35 (in the project it is m3x36.5, but it is the same) | 2 | - | - |
+|Bearing 6700ZZ | 3 | [Amazon](https://amzn.eu/d/4FSmGKP) | 10 |
 
 # Electrical diagram
 
@@ -75,3 +71,5 @@ Coming Soon.
 # Robot assembly
 
 Coming Soon.
+
+# Installation Firmware
