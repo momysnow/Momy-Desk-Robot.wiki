@@ -17,6 +17,16 @@
 | 24-pin 0.5mm FFC / FPC Extender | [Adafruit](https://www.adafruit.com/product/4524), [Aliexpress](https://it.aliexpress.com/item/1005006003132620.html?spm=a2g0o.productlist.main.17.6bf6648cn6rEHd&algo_pvid=f9f2bf9b-9939-40bb-949a-6efeb03c7cad&algo_exp_id=f9f2bf9b-9939-40bb-949a-6efeb03c7cad-8&pdp_npi=4%40dis%21EUR%214.71%212.83%21%21%2135.70%2121.42%21%40211b801a17078759256728616ef42c%2112000035267047240%21sea%21IT%212764579671%21&curPageLogUid=iXveTre4aMej&utparam-url=scene%3Asearch%7Cquery_from%3A) | 1 | 3 |
 | 24-pin Extension Cable 0.5mm Pitch - 20/25cm | [Adafruit](https://www.adafruit.com/product/4230), [Aliexpress](https://it.aliexpress.com/item/1005005978441534.html?spm=a2g0o.productlist.main.9.6bf6648cn6rEHd&algo_pvid=f9f2bf9b-9939-40bb-949a-6efeb03c7cad&algo_exp_id=f9f2bf9b-9939-40bb-949a-6efeb03c7cad-4&pdp_npi=4%40dis%21EUR%212.71%212.71%21%21%2120.58%2120.58%21%40211b801a17078759256728616ef42c%2112000035145301579%21sea%21IT%212764579671%21&curPageLogUid=kwBMxF55aIg8&utparam-url=scene%3Asearch%7Cquery_from%3A) | 1 | 4 |
 
+## Attention!!
+### - The screen must also have the Board in order to be connected to the ESP32S3.
+<img
+   src="https://github.com/momysnow/Momy-Desk-Robot/blob/636a5c07ce4ab78467a821e75dd6494d76a7b7c7/image/tutorial/correct_screen.jpg"
+   alt="correct screen"
+   height="300px"
+/>
+
+### - If purchasing a screen outside of those indicated, even if similar, attention must be paid to the connectors, which could be different, preventing assembly with the support or even preventing insertion due to size differences.
+
 ## Mechanical components
 ### Print
 <img
