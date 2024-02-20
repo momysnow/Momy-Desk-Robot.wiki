@@ -3,6 +3,7 @@
 * [TFT_eSPI](https://www.arduino.cc/reference/en/libraries/tft_espi/)
 * [DHT sensor](https://www.arduino.cc/reference/en/libraries/dht-sensor-library/)
 * [Adafruit PWM Servo Driver Library](https://www.arduino.cc/reference/en/libraries/adafruit-pwm-servo-driver-library/)
+* [Adafruit Zero I2S library](https://www.arduino.cc/reference/en/libraries/adafruit-zero-i2s-library/)
 * [PubSubClient](https://www.arduino.cc/reference/en/libraries/pubsubclient/)
 * [SimpleTimer](https://www.arduino.cc/reference/en/libraries/simpletimer/)
 * [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
