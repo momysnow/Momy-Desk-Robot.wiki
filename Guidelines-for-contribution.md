@@ -34,3 +34,6 @@ In the process of developing code, it is essential to follow best practices aime
 - **Library Independence**: Ensure that libraries are independent and can function autonomously without external dependencies.
 
 These guidelines will help develop high-quality, robust, and efficient code, enhancing productivity and the quality of the developed software.
+
+## Design UI
+for the icons you need to either create them or use https://www.mingcute.com/
