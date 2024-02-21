@@ -114,11 +114,13 @@ Coming Soon.
    - Install the following libraries via Library Manager:
      - [TFT_eSPI](https://www.arduino.cc/reference/en/libraries/tft_espi/)
      - [DHT sensor](https://www.arduino.cc/reference/en/libraries/dht-sensor-library/)
-     - [ESP32Servo](https://www.arduino.cc/reference/en/libraries/esp32servo/)
+     - [Adafruit PWM Servo Driver Library](https://www.arduino.cc/reference/en/libraries/adafruit-pwm-servo-driver-library/)
+     - [Adafruit Zero I2S library](https://www.arduino.cc/reference/en/libraries/adafruit-zero-i2s-library/)
      - [PubSubClient](https://www.arduino.cc/reference/en/libraries/pubsubclient/)
      - [SimpleTimer](https://www.arduino.cc/reference/en/libraries/simpletimer/)
      - [WiFiManager](https://www.arduino.cc/reference/en/libraries/wifimanager/)
-     - [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor)
+     - [Adafruit_Sensor](https://github.com/adafruit/Adafruit_Sensor/)
+     - [ArduinoJson](https://www.arduino.cc/reference/en/libraries/arduinojson/)
 
 8. **Final Steps**:
    - Install the project [Momy-Desk-Robot](https://github.com/momysnow/Momy-Desk-Robot).
