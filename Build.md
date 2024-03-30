@@ -124,6 +124,6 @@ Coming Soon.
 
 8. **Final Steps**:
    - Install the project [Momy-Desk-Robot](https://github.com/momysnow/Momy-Desk-Robot).
-   - Navigate to [utilities_code](https://github.com/momysnow/Momy-Desk-Robot/tree/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/utilities_code), copy [User_Setup.h](https://github.com/momysnow/Momy-Desk-Robot/blob/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/utilities_code/User_Setup.h), and paste it into the library folder [TFT_eSPI](https://www.arduino.cc/reference/en/libraries/tft_espi/), overwriting the existing file.
+   - Navigate to [utilities_code](https://github.com/momysnow/Momy-Desk-Robot/tree/d9a8f7b99a3cd010917d9534d3c426a38cb668e5/utilities_code), copy [User_Setup.h](https://github.com/momysnow/Momy-Desk-Robot/blob/main/utilities_code/User_Setup.h), and paste it into the library folder [TFT_eSPI](https://www.arduino.cc/reference/en/libraries/tft_espi/), overwriting the existing file.
    - Open the folder [boot](https://github.com/momysnow/Momy-Desk-Robot/tree/main/boot) and open [boot.ino](https://github.com/momysnow/Momy-Desk-Robot/blob/main/boot/boot.ino).
    - Upload the file to your ESP32S3, ensuring you select the correct port and board type, then click `Upload`.
